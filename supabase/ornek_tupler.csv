@@ -1,0 +1,9 @@
+raw_qr_value,gas_type,volume_liters,status,serial_number,notes
+OX-2026-00901,Oksijen,50,full,OX-2026-00901,Depo A Rafi
+https://gaz.firma.com/t/OX-2026-00902,Oksijen,50,empty,OX-2026-00902,Dolum bekliyor
+AR-2026-00903,Argon,50,full,AR-2026-00903,Saf Argon 99.999
+CO2-2026-00904,CO2,40,full,CO2-2026-00904,Gida tipi CO2
+AZ-2026-00905,Azot,50,empty,AZ-2026-00905,Test sonrasi bos
+AS-2026-00906,Asetilen,40,full,AS-2026-00906,Kaynak asetilen
+LPG-2026-00907,LPG,45,full,LPG-2026-00907,Sanayi tipi LPG
+https://qr.endustrigaz.tr/id=OX-10-00908,Oksijen,10,full,OX-10-00908,Medikal 10L
